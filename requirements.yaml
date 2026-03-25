@@ -1,0 +1,20 @@
+packages:
+  "recharts": "For dashboard and student performance analytics charts"
+  "tesseract.js": "For OCR-based marks entry feature"
+  "date-fns": "For formatting dates cleanly"
+  "lucide-react": "For beautiful consistent icons across the UI"
+  "zod": "For form validation schemas"
+  "@hookform/resolvers": "For integrating Zod with react-hook-form"
+  "react-hook-form": "For robust form state management"
+
+images:
+  - path: "artifacts/school-erp/public/images/login-bg.png"
+    description: "Clean modern abstract geometric background in professional deep blue and navy tones, suitable for an academic software login page"
+    aspect_ratio: "16:9"
+  - path: "artifacts/school-erp/public/images/academic-hero.png"
+    description: "Subtle professional university or school campus abstract illustration in deep blue monochrome"
+    aspect_ratio: "3:4"
+
+notes:
+  - Expect API generated hooks to be imported from @workspace/api-client-react
+  - wouter is used for routing
